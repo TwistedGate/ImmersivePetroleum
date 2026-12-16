@@ -1,0 +1,151 @@
+tile.immersivepetroleum.fluid_diesel.name=Diesel
+tile.immersivepetroleum.fluid_crude_oil.name=Pétrole brut
+tile.immersivepetroleum.fluid_lubricant.name=Lubrifiant
+tile.immersivepetroleum.fluid_gasoline.name=Essence
+tile.immersivepetroleum.fluid_napalm.name=Napalm
+
+tile.immersivepetroleum.stone_decoration.asphalt.name=Béton bitumineux
+
+tile.immersivepetroleum.metal_device.automatic_lubricator.name=Lubrificateur automatique
+tile.immersivepetroleum.metal_device.gas_generator.name=Générateur portable
+
+tile.immersivepetroleum.metal_multiblock.pumpjack.name=Chevalet de pompage
+tile.immersivepetroleum.metal_multiblock.distillation_tower.name=Tour de distillation
+tile.immersivepetroleum.metal_multiblock.pumpjack_parent.name=Chevalet de pompage
+tile.immersivepetroleum.metal_multiblock.distillation_tower_parent.name=Tour de distillation
+
+chat.immersivepetroleum.info.coresample.oil=%s mB de %s
+chat.immersivepetroleum.info.coresample.noOil=Aucun réservoir de fluide
+chat.immersivepetroleum.info.coresample.oilRep=Jusqu'à %d mB/tick de traces de %s
+chat.immersivepetroleum.info.schematic.noMultiblock=À fabriquer avec le Manuel de l'ingénieur
+chat.immersivepetroleum.info.schematic.build0=Affiche les instructions
+chat.immersivepetroleum.info.schematic.build1=pour construire : %s
+chat.immersivepetroleum.info.schematic.center=Centré en (%d, %d, %d)
+chat.immersivepetroleum.info.schematic.controls=%s pour pivoter, %s + %s pour inverser
+
+fluid.diesel=Diesel
+fluid.oil=Pétrole brut
+fluid.lubricant=Lubrifiant
+fluid.gasoline=Essence
+fluid.napalm=Napalm
+
+item.immersivepetroleum.material.bitumen.name=Bitume
+item.immersivepetroleum.material.petcoke.name=Coke de pétrole
+item.immersivepetroleum.upgrades.reinforced_hull.name=Coque renforcée
+item.immersivepetroleum.upgrades.icebreaker.name=Étrave brise-glace
+item.immersivepetroleum.upgrades.tank.name=Réservoir de carburant agrandi
+item.immersivepetroleum.upgrades.rudders.name=Gouvernails de manœuvre
+item.immersivepetroleum.upgrades.paddles.name=Pagaies de secours
+
+item.immersivepetroleum.schematic.name=Projecteur : %s
+
+item.immersivepetroleum.speedboat.name=Hors-bord
+
+item.immersivepetroleum.oil_can.name=Burette de lubrifiant
+
+itemGroup.immersivepetroleum=Immersive Petroleum
+
+ie.manual.entry.blank_text=
+
+desc.immersiveengineering.info.multiblock.IP:DistillationTower=Tour de distillation
+desc.immersiveengineering.info.multiblock.IP:Pumpjack=Chevalet de pompage
+
+desc.immersiveengineering.info.multiblock.IE:AutoWorkbench=Établi automatisé
+desc.immersiveengineering.info.multiblock.IE:AlloySmelter=Four à alliages
+
+desc.immersivepetroleum.info.reservoir.oil=Réservoir de pétrole
+desc.immersivepetroleum.info.reservoir.aquifer=Aquifère
+desc.immersivepetroleum.info.reservoir.lava=Chambre magmatique
+
+desc.immersivepetroleum.flavour.upgrades.reinforced_hull=Rend le hors-bord résistant au feu et augmente sa santé
+desc.immersivepetroleum.flavour.upgrades.icebreaker=Permet au hors-bord de briser la glace et de blesser les monstres
+desc.immersivepetroleum.flavour.upgrades.tank=Augmente la capacité du réservoir de carburant du hors-bord
+desc.immersivepetroleum.flavour.upgrades.rudders=Permet au hors-bord de prendre des virages plus serrés
+desc.immersivepetroleum.flavour.upgrades.paddles=Permet de pagayer avec le hors-bord en cas de panne de carburant
+
+
+
+ie.manual.entry.distillationTower.name=Tour de distillation
+ie.manual.entry.distillationTower.subtext=Peu respectueuse de l'environnement
+ie.manual.entry.distillationTower0=La tour de distillation est une grande structure multibloc qui sépare le pétrole brut en plusieurs sous-produits. Elle se construit comme illustré et se forme en utilisant le Marteau de l'ingénieur sur le bloc d'ingénierie Redstone.<br><br>Le pétrole brut peut être injecté dans la tour de distillation par la trappe arrière marquée d'un point bleu, où il sera chauffé jusqu'à se séparer en plusieurs couches. Cela produit divers fluides et a une chance de produire du bitume comme sous-produit.
+ie.manual.entry.distillationTower1=La tour de distillation consomme <config;i;distillationTower_operationCost> Flux par opération et convertit jusqu'à 25 mB de pétrole brut par tick en diesel, lubrifiant, essence et bitume. Le mélange de fluides produit sort par la trappe latérale marquée d'un point orange ; le bitume sort par la trappe avant.<br><br>Le diesel peut servir à la <link;dieselgen;§o§nproduction §o§nd'énergie§r>, le lubrifiant à <link;lubricant;§o§nhuiler §o§nles §o§nmachines§r>, et l'essence à <link;portableGenerator;§o§nalimenter §o§ndes §o§nmoteurs§r>, des <link;speedboat;§o§nvéhicules§r> ou à fabriquer du <link;napalm;§o§nnapalm§r>. Le bitume sert à fabriquer du <link;asphalt;§o§nbéton bitumineux§r>.
+ie.manual.entry.distillationTower2=Voici les opérations que la tour de distillation peut effectuer :
+
+ie.manual.entry.pumpjack.name=Chevalet de pompage
+ie.manual.entry.pumpjack.subtext=Pompe, pompe, pompe
+ie.manual.entry.pumpjack0=Le chevalet de pompage est un multibloc qui extrait le pétrole brut des gisements situés sous la bedrock. La structure se forme en utilisant le Marteau de l'ingénieur sur le bloc d'ingénierie lourde de la deuxième couche.
+ie.manual.entry.pumpjack1=Le chevalet de pompage consomme <config;i;pumpjack_consumption> Flux/t pour pomper le pétrole brut à raison de <config;i;pumpjack_speed> mB/t. Le pétrole produit est automatiquement éjecté par les deux ports latéraux marqués d'un point orange.<br><br>Un gisement de pétrole moyen mettra <config;i;pumpjack_days> jours à s'épuiser, mais l'ajout de chevalets supplémentaires peut accélérer le processus.<br><br>Appliquer un signal de redstone sur le panneau de contrôle arrête le fonctionnement de la machine ; ce comportement peut être inversé à l'aide du Marteau de l'ingénieur.
+ie.manual.entry.pumpjack1alt=Le chevalet de pompage consomme <config;i;pumpjack_consumption> Flux/t pour pomper le pétrole brut à raison de <config;i;pumpjack_speed> mB/t. Le pétrole produit est automatiquement éjecté par les deux ports latéraux.<br><br>Un gisement de pétrole moyen mettra <config;i;pumpjack_days> jours à s'épuiser, mais l'ajout de chevalets supplémentaires peut accélérer le processus.<br><br>Appliquer un signal de redstone sur le panneau de contrôle arrête le fonctionnement de la machine ; ce comportement peut être inversé à l'aide du Marteau de l'ingénieur. Il faut des tuyaux jusqu'à la bedrock pour fonctionner.
+
+
+ie.manual.entry.oil.name=Réservoirs de fluide
+ie.manual.entry.oil.subtext=L'or noir
+ie.manual.entry.oil0=En minant près de la bedrock, vous avez parfois remarqué une substance noire, visqueuse et inflammable : le pétrole. Le pétrole n'est que l'un des nombreux fluides qui se cachent sous cette roche impénétrable, mais vous ne pourrez pas percer ces réserves par vos propres moyens.<br><br>Avec l'aide d'une <link;pumpjack;§o§nmachine §o§nspécialement §o§nconçue§r>, vous pourrez peut-être mettre la main sur le contenu de ces réservoirs.
+ie.manual.entry.oil1=La <link;minerals;§o§nforeuse §o§nd'échantillons§r> permet de déterminer si un réservoir se trouve dans un chunk donné et donne une idée de la taille du gisement.<br><br>Malgré le volume fini de fluide dans chaque chunk, certains types de réservoirs peuvent contenir des traces de fluide encore récupérables une fois le chunk épuisé. Utiliser plusieurs chevalets de pompage dans un chunk épuisé n'apporte aucun avantage.
+ie.manual.entry.oil2=%1$s %6$s<br>Il contient de %3$s à %4$s mB de %2$s.%5$s
+ie.manual.entry.oilConsonant=
+ie.manual.entry.oilVowel=
+ie.manual.entry.oilDimValid=§l%1$s§r est un type de réservoir de fluide que l'on trouve dans : %2$s.
+ie.manual.entry.oilDimInvalid=§l%1$s§r est un type de réservoir de fluide que l'on trouve partout sauf dans : %2$s.
+ie.manual.entry.oilDimAny=§l%1$s§r est un type de réservoir de fluide que l'on trouve dans toutes les dimensions.
+ie.manual.entry.oilReplenish=<br>Une fois le réservoir épuisé, un seul chevalet de pompage peut extraire %1$d mB/tick de traces de %2$s.
+ie.manual.entry.oilBiomeValid=Ce réservoir se génère dans les biomes suivants : %s.
+ie.manual.entry.oilBiomeInvalid=Ce réservoir se génère dans tous les biomes sauf : %s.
+ie.manual.entry.oilBiomeAny=Ce réservoir se génère dans n'importe quel biome.
+
+ie.manual.entry.asphalt.name=Béton bitumineux
+ie.manual.entry.asphalt.subtext=Matériau d'autoroute
+ie.manual.entry.asphalt0=Le béton bitumineux, lié par du bitume collant, est une alternative plus sombre au béton ordinaire. Il peut être produit avec les sous-produits du traitement du pétrole brut dans la <link;distillationTower;§n§otour §n§ode §n§odistillation§r>.
+
+ie.manual.entry.schematics.name=Projecteur de multiblocs
+ie.manual.entry.schematics.subtext=Des instructions précieuses
+ie.manual.entry.schematics0=Quand il s'agit de construire de grandes structures multiblocs, consulter sans cesse votre Manuel de l'ingénieur devient fastidieux. En fabriquant un projecteur rudimentaire, vous pensez pouvoir projeter les plans de ces structures dans le monde pour qu'ils servent de modèle.
+ie.manual.entry.schematics1=Si vous ouvrez votre Manuel de l'ingénieur à la page d'une structure multibloc, puis le placez dans un établi avec un projecteur, vous pouvez régler la diapositive interne sur ce multibloc. Le projecteur servira alors de guide de construction en trois dimensions.
+ie.manual.entry.schematics2=Tenir un projecteur affiche la structure. Appuyer sur la touche de sélection de bloc fait pivoter la structure, et le faire en étant accroupi l'inverse. Un clic droit verrouille l'image en place, où elle restera affichée tant que le projecteur est dans votre barre d'action.<br><br>S'accroupir et faire un clic droit avec un projecteur dont l'image est verrouillée la déverrouille.<br><br>En mode Créatif, s'accroupir en verrouillant l'image construit automatiquement le multibloc.
+
+ie.manual.entry.speedboat.name=Hors-bord
+ie.manual.entry.speedboat.subtext=Chevaucheur de vagues
+ie.manual.entry.speedboat0=Vous pouvez désormais parcourir les mers à grande vitesse grâce au hors-bord. Le hors-bord fonctionne à l'<link;distillationTower;§n§oessence§r>, qui peut être ajoutée avec un seau ou un <link;jerrycan;§n§ojerrycan§r>. L'essence est consommée quand on avance ou recule avec le hors-bord. Maintenir la touche de saut augmente la vitesse du bateau, mais au prix d'une consommation de carburant plus élevée et d'un rayon de braquage accru.
+ie.manual.entry.speedboat1=Comme d'autres appareils, le hors-bord peut être modifié dans l'<link;workbench;§o§nétabli §o§nde §o§nl'ingénieur§r>.<br><br>Le §6réservoir de carburant agrandi§r permet au hors-bord de contenir deux fois plus de carburant.
+ie.manual.entry.speedboat2=Un jeu de §6gouvernails de manœuvre§r donne au hors-bord la capacité de changer de direction bien plus vite, ce qui améliore radicalement la maniabilité. Avec cette amélioration, le rayon de braquage du bateau est considérablement réduit.
+ie.manual.entry.speedboat3=Naviguer dans les climats plus froids devient un jeu d'enfant avec l'§6étrave brise-glace§r, qui permet au hors-bord de foncer à travers la glace. En plus de faciliter les déplacements, l'étrave permet au hors-bord de blesser les monstres qu'il percute.
+ie.manual.entry.speedboat4=Si vous cherchez à explorer au-delà de ce royaume, ou si vous voulez simplement rendre votre hors-bord plus résistant aux éléments, pensez à installer une §6coque renforcée§r. La coque en acier accorde au bateau davantage de santé et une résistance au feu, ce qui permet de naviguer sur les vastes lacs de lave du Nether.
+ie.manual.entry.speedboat5=Équiper votre hors-bord d'une paire de §6pagaies de secours§r signifie que tomber en panne de carburant n'est plus la catastrophe d'autrefois. Si le réservoir du bateau est vide, vous pouvez pagayer comme avec une barque traditionnelle.
+
+ie.manual.entry.lubricant.name=Lubrifiant
+ie.manual.entry.lubricant.subtext=Ça glisse tout seul
+ie.manual.entry.lubricant0=Aucune machine n'est parfaite, pas même les vôtres. Les frottements inévitables entre les pièces mobiles empêchent vos appareils de fonctionner à pleine capacité : c'est là qu'intervient le lubrifiant. Il garantit qu'une machine raccordée tourne à plein régime, à <config;d;autoLubricant_speedup>x sa vitesse de base. Les <link;pumpjack;§n§ochevalets §n§ode §n§opompage§r>, les <link;excavator;§n§oexcavatrices§r> et les <link;crusher;§n§obroyeurs§r> peuvent tous être lubrifiés.
+ie.manual.entry.lubricant1=La burette de lubrifiant permet d'appliquer manuellement un fluide lubrifiant sur une machine. Le lubrifiant de pétrole est le plus efficace, mais l'<link;squeezer;§n§ohuile §n§overgétale§r> fonctionne aussi. Une fois la burette pleine, faites simplement un clic droit sur un bloc valide pour le lubrifier. Tant qu'elle est accélérée, la machine goutte de façon visible.
+ie.manual.entry.lubricant2=Les golems de fer peuvent aussi être lubrifiés, ce qui les soigne et augmente temporairement leur vitesse et leur force.<br><br>Un <link;chemthrower;§o§nlance-produits §o§nchimiques§r> peut aussi servir à appliquer un lubrifiant sur des blocs, mais de façon moins efficace. Il suffit de pulvériser un fluide lubrifiant valide sur une machine pour qu'elle se mette à fonctionner à pleine vitesse.
+
+ie.manual.entry.automaticLubricator.name=Lubrificateur automatique
+ie.manual.entry.automaticLubricator.subtext=Les mains libres
+ie.manual.entry.automaticLubricator0=Appliquer manuellement du <link;distillationTower;§n§olubrifiant§r> sur les machines peut être fatigant et souvent agaçant. Le lubrificateur automatique s'en charge à votre place une fois fixé sur une machine. L'endroit où il doit être fixé est mis en évidence quand vous tenez un lubrificateur en main.
+ie.manual.entry.automaticLubricator1=Une fois correctement placé, des tuyaux de lubrification se forment autour de la machine. Il suffit alors de l'alimenter en lubrifiant de pétrole ou en <link;squeezer;§n§ohuile §n§overgétale§r>.
+
+ie.manual.entry.portableGenerator.name=Générateur portable
+ie.manual.entry.portableGenerator.subtext=Plein d'essence
+ie.manual.entry.portableGenerator0=Le générateur portable est une solution d'alimentation mobile tout-en-un. Ce groupe électrogène à <link;distillationTower;§n§oessence§r> produit jusqu'à <config;i;portableGenerator_flux> Flux/t en fonctionnement et dispose d'un tampon d'énergie interne de 100 000 RF.
+ie.manual.entry.portableGenerator1=Le générateur portable accepte le carburant par un simple clic droit avec un seau. L'essence ou un autre carburant peut aussi être acheminé par tuyau depuis le dessus. L'énergie est transmise directement par des câbles BT ou MT, sans connecteurs. Appliquer un signal de redstone arrête la production.<br><br>S'accroupir et faire un clic droit sur le générateur le ramasse en conservant toute l'énergie et le carburant stockés.
+
+ie.manual.entry.napalm.name=Napalm
+ie.manual.entry.napalm.subtext=Méfiez-vous du dieu fleuve
+ie.manual.entry.napalm0=Le napalm est une substance extrêmement inflammable qui peut être créée dans le <link;mixer;§n§omélangeur§r> à partir d'<link;distillationTower;§n§oessence§r> et de trois doses de poudre d'aluminium. Il ne sert pratiquement qu'à la destruction gratuite : une fois le napalm enflammé, le feu se propage presque instantanément sur sa surface, ce qui permet une déforestation rapide. Il constitue aussi un carburant très efficace pour le <link;chemthrower;§n§olance-produits chimiques§r>.
+
+ie.manual.category.ip.name=Traitement du pétrole
+
+chat.immersivepetroleum.command.help.help=§6Utilisation : /ip help <commande> [sous-commandes ...]§r<br> Pour obtenir plus d'informations sur la commande indiquée ou, éventuellement, ses sous-commandes
+chat.immersivepetroleum.command.reservoir.help=§6Utilisation : /ip reservoir <list|get|set|setAmount|setCapacity>§r
+chat.immersivepetroleum.command.reservoir.list.help=§6Utilisation : /ip reservoir list§r<br> Liste tous les réservoirs enregistrés
+chat.immersivepetroleum.command.reservoir.get.help=§6Utilisation : /ip reservoir get§r<br> Affiche le réservoir du chunk
+chat.immersivepetroleum.command.reservoir.set.help=§6Utilisation : /ip reservoir set [réservoir]§r<br> Définit un réservoir forcé pour le chunk. Ne pas indiquer de réservoir pour supprimer le forçage.
+chat.immersivepetroleum.command.reservoir.setAmount.help=§6Utilisation : /ip reservoir setAmount <nombre>§r<br> Définit la quantité de mB de fluide restant dans le chunk.
+chat.immersivepetroleum.command.reservoir.setCapacity.help=§6Utilisation : /ip reservoir setCapacity <nombre>§r<br> Définit la quantité maximale de mB de fluide dans le chunk.
+chat.immersivepetroleum.command.reservoir.get=Le chunk contient : %1$s <br>Forçage : %2$s <br>Quantité : %3$s
+chat.immersivepetroleum.command.reservoir.set.invalidReservoir=§cRéservoir invalide, « %1$s » n'est pas un identifiant valide. Utilisez « /ip reservoir list » pour la liste de tous les identifiants.§r
+chat.immersivepetroleum.command.reservoir.set.sucess=Réservoir forcé défini sur « %1$s »
+chat.immersivepetroleum.command.reservoir.set.clear=Forçage du réservoir (%1$s) supprimé.
+chat.immersivepetroleum.command.reservoir.setAmount.NFE=Erreur, « %1$s » n'est pas un nombre valide
+chat.immersivepetroleum.command.reservoir.setAmount.sucess=Quantité du réservoir définie sur « %1$s »
+chat.immersivepetroleum.command.reservoir.setCapacity.NFE=Erreur, « %1$s » n'est pas un nombre valide
+chat.immersivepetroleum.command.reservoir.setCapacity.sucess=Capacité du réservoir définie sur « %1$s »

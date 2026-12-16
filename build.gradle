@@ -1,7 +1,7 @@
 buildscript {
     repositories {
-        jcenter()
-        maven { url = "http://files.minecraftforge.net/maven" }
+        mavenCentral()
+        maven { url = "https://maven.minecraftforge.net" }
     }
     dependencies {
         classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
@@ -39,15 +39,15 @@ minecraft {
 repositories {
     maven { // JEI & Tinkers
         name 'DVS1 Maven FS'
-        url 'http://dvs1.progwml6.com/files/maven'
+        url 'https://modmaven.dev'
     }
     maven {
         name 'jared maven'
-        url 'http://blamejared.com/maven'
+        url 'https://maven.blamejared.com'
     }
     maven {
         name 'JEI'
-        url 'http://dvs1.progwml6.com/files/maven'
+        url 'https://modmaven.dev'
     }
 }
 
